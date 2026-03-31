@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>NexoWeb</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0a;
+      color: white;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(0,0,0,0.8);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      z-index: 1000;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      color: #ff6600;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 120px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #ff6600;
+      padding: 12px 25px;
+      color: white;
+      border: none;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #ff8533;
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      flex: 1;
+      min-width: 250px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .benefits {
+      background: #111;
+    }
+
+    .benefits div {
+      margin: 15px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: black;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h3>NexoWeb</h3>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <h1>Creamos webs que hacen crecer tu negocio</h1>
+  <p>Diseño moderno, rápido y profesional</p>
+  <a href="#contacto" class="btn">Quiero mi web</a>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Diseño web</h3>
+      <p>Páginas modernas adaptadas a cualquier negocio.</p>
+    </div>
+    <div class="card">
+      <h3>Tiendas online</h3>
+      <p>Vende tus productos con una web profesional.</p>
+    </div>
+    <div class="card">
+      <h3>Optimización</h3>
+      <p>Mejora la velocidad y el rendimiento de tu web.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="benefits">
+  <h2>¿Qué ganas?</h2>
+
+  <div>
+    <h3>✔ Más clientes</h3>
+    <p>Tu web atraerá personas interesadas en tus servicios 24/7.</p>
+  </div>
+
+  <div>
+    <h3>✔ Mejor imagen</h3>
+    <p>Da una impresión profesional desde el primer momento.</p>
+  </div>
+
+  <div>
+    <h3>✔ Más ventas</h3>
+    <p>Convierte visitas en clientes con un diseño optimizado.</p>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Escríbeme para empezar tu web</p>
+  <a href="mailto:nexowebinfo054@mail.com" class="btn">Pedir mi web</a>
+</section>
+
+<footer>
+  <p>© 2026 NexoWeb</p>
+</footer>
+
+</body>
+</html>
